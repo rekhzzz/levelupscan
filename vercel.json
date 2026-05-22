@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/sitemap.xml",
+      "destination": "https://YOUR_BACKEND_API_URL/sitemap.xml"
+    },
+    {
+      "source": "/api/:match*",
+      "destination": "https://YOUR_BACKEND_API_URL/api/:match*"
+    },
+    {
+      "source": "/((?!api|.*\\.xml|.*\\.txt|robots\\.txt).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
